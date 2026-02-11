@@ -2,6 +2,7 @@
 Supervised learning
 
 Here is a professionally structured `README.md` file based on your Teachable Machine model. Since the specific classes of your model (what it identifies) are private to the training session, I have included **placeholders** in brackets like `[Class Name]` for you to fill in.
+<img width="278" height="132" alt="image" src="https://github.com/user-attachments/assets/9e95fa61-ef68-49e1-ab82-e50c9d6bdfb2" />
 
 ---
 
